@@ -1,12 +1,11 @@
 Welcome to the spring-boot-samples wiki!
 
-Example-1
-The example-1 shows you how to do Spring-Boot-2 integration test with JUnit 5, and also Mockito.
+**Example-1**
+This example demonstrates how simple Spring Boot application can be tested with integration test with JUnit 5, and also Mockito.
 
-Spring Boot 2.1.2.RELEASE
-JUnit 5
-Mockito 2
-Maven 3
-In short, exclude junit4 from spring-boot-starter-test, and include the JUnit 5 jupiter engine manually, done.
+* Spring Boot 2.6.2.RELEASE
+* JUnit 5 - jupiter engine
+* Mockito 2
+* Maven 3
 
-Let see the following Spring boot MVC web application, and how to perform unit test with JUnit 5 and mocking with Mockito framework.
+Spring boot MVC web application, and how to perform the unit test with JUnit 5 and mocking with Mockito framework.
